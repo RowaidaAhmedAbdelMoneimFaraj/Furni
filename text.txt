@@ -1,0 +1,7 @@
+      background-color: #ffc107;
+    color: rgba(255,255,255,.55);
+    background-color: #3b5d50;
+
+    font-family: "Inter", sans-serif;
+    font-style: normal;
+    #eff2f1
